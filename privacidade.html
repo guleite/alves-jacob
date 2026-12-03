@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade | Alves Jacob Advogados</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4B0102">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+<style>
+  .simples { padding: calc(var(--topo-h) + clamp(48px, 8vw, 110px)) var(--pad) clamp(80px, 10vw, 140px); }
+  .simples article { max-width: 64ch; }
+  .simples h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(2.2rem, 4.4vw, 3.4rem); line-height: 1.05; margin-bottom: 28px; }
+  .simples h2 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; margin: 40px 0 10px; color: var(--bor); }
+  .simples p { color: var(--bas-2); line-height: 1.65; margin-bottom: 12px; }
+  .simples a { color: var(--bor); }
+  .simples .troca { display: flex; gap: 14px; margin-bottom: 40px; font-size: .95rem; }
+  .simples .troca button { font: inherit; background: none; border: 0; padding: 4px 0; color: var(--bas-2); cursor: pointer; border-bottom: 1px solid transparent; }
+  .simples .troca button[aria-pressed="true"] { color: var(--bor); border-color: var(--bor); }
+  .simples .voltar { display: inline-block; margin-top: 44px; }
+  .simples article + article { margin-top: 90px; padding-top: 60px; border-top: 1px solid var(--fio); }
+  .js .simples article[hidden] { display: none; }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<header class="topo is-solido">
+  <a class="topo-marca" href="index.html" aria-label="Voltar ao site da Alves Jacob">
+    <span class="logo" aria-hidden="true"></span>
+  </a>
+</header>
+
+<main class="simples">
+  <div class="troca" role="group" aria-label="Idioma / Language">
+    <button type="button" data-l="pt" aria-pressed="true">Português</button>
+    <button type="button" data-l="en" aria-pressed="false">English</button>
+  </div>
+
+  <article lang="pt-BR" data-l="pt">
+    <h1>Política de privacidade</h1>
+    <p>Este texto explica como a Alves Jacob Advogados trata os dados enviados pela ficha do caso deste site, conforme a Lei nº 13.709/2018 (LGPD).</p>
+
+    <h2>Quais dados a ficha pede</h2>
+    <p>Idioma de atendimento, país onde você está, assunto, cidade do caso, prazo, nome, número de WhatsApp e, se quiser, um resumo de uma frase. Não envie documentos, senhas ou dados de outras pessoas por este canal.</p>
+
+    <h2>Para que são usados</h2>
+    <p>Somente para responder ao seu contato e encaminhá-lo ao advogado certo. Os dados não são vendidos nem usados para publicidade.</p>
+
+    <h2>Como o envio acontece</h2>
+    <p>A ficha monta uma mensagem e abre o WhatsApp no seu aparelho. Nada é enviado antes de você tocar em enviar. A partir daí também valem as regras de privacidade do WhatsApp.</p>
+
+    <h2>Sigilo profissional</h2>
+    <p>O que você conta ao escritório fica protegido pelo sigilo profissional da advocacia, mesmo que não haja contratação. O primeiro contato não cria relação de cliente e advogado nem é uma consulta jurídica.</p>
+
+    <h2>Seus direitos</h2>
+    <p>Você pode pedir acesso, correção ou exclusão dos seus dados pelo e-mail <a href="mailto:info@alvesjacob.com">info@alvesjacob.com</a>.</p>
+
+    <a class="voltar" href="index.html">Voltar ao site</a>
+  </article>
+
+  <article lang="en" data-l="en">
+    <h1>Privacy policy</h1>
+    <p>This page explains how Alves Jacob Law Firm handles the details sent through the case form on this website, under Brazil’s data protection law (Law 13,709/2018, LGPD).</p>
+
+    <h2>What the form asks for</h2>
+    <p>Preferred language, the country you are in, the matter, the city of the case, timing, your name, your WhatsApp number and, if you like, a one-sentence summary. Please do not send documents, passwords or other people’s details through this channel.</p>
+
+    <h2>How the details are used</h2>
+    <p>Only to reply to you and pass your message to the right lawyer. Your details are not sold or used for advertising.</p>
+
+    <h2>How sending works</h2>
+    <p>The form builds a message and opens WhatsApp on your device. Nothing is sent until you press send. From then on, WhatsApp’s own privacy terms also apply.</p>
+
+    <h2>Professional confidentiality</h2>
+    <p>Whatever you tell the firm is covered by attorney confidentiality, even if you do not go on to hire it. A first contact does not create a lawyer–client relationship and is not legal advice.</p>
+
+    <h2>Your rights</h2>
+    <p>You can ask to access, correct or delete your details by writing to <a href="mailto:info@alvesjacob.com">info@alvesjacob.com</a>.</p>
+
+    <a class="voltar" href="index.html">Back to the website</a>
+  </article>
+</main>
+
+<script>
+  (function () {
+    var botoes = document.querySelectorAll('.troca button');
+    var artigos = document.querySelectorAll('article[data-l]');
+    function mostrar(l) {
+      artigos.forEach(function (a) { a.hidden = a.dataset.l !== l; });
+      botoes.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.l === l)); });
+      document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+      document.title = l === 'en' ? 'Privacy policy | Alves Jacob Law Firm' : 'Política de privacidade | Alves Jacob Advogados';
+    }
+    var q = new URLSearchParams(location.search).get('lang');
+    var salvo = null;
+    try { salvo = localStorage.getItem('aj-lang'); } catch (e) {}
+    mostrar(q === 'en' || q === 'pt' ? q : salvo === 'en' ? 'en' : 'pt');
+    botoes.forEach(function (b) {
+      b.addEventListener('click', function () {
+        mostrar(b.dataset.l);
+        try { localStorage.setItem('aj-lang', b.dataset.l); } catch (e) {}
+      });
+    });
+  })();
+</script>
+</body>
+</html>
